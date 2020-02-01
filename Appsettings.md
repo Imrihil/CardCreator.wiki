@@ -31,7 +31,7 @@ The language parameter is used to establish language of application. Available l
 * pl-PL.
 
 Example appsettings.json file is presented below:
-`
+```
 {
   "Buttons": [
     {
@@ -63,4 +63,4 @@ Example appsettings.json file is presented below:
   "ImageCacheTimeout": 10,
   "Language": "en-US"
 }
-`
+```
