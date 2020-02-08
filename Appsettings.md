@@ -30,6 +30,8 @@ The language parameter is used to establish language of application. Available l
 * en-US,
 * pl-PL.
 
+# Example
+
 Example appsettings.json file is presented below:
 ```
 {
