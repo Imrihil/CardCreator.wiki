@@ -6,7 +6,7 @@ A value of PageOrientation could be **Portrait** or **Landscape**.
 ## PageMarginPts
 A size of page margins, equals for top, bottom, left and right in points (1/72 of inch).
 ## CardsMarginPts
-A size of a space between cards, equals for tob, bottom, left and right in points (1/72 of inch). For easy printing and cutting, margin of size 1pts is suggested.
+A size of a space between cards, equals for tob, bottom, left and right in points (1/72 of inch). For easy printing and cutting, margin of size 1pt is suggested.
 
 # Example
 
