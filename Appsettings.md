@@ -48,9 +48,9 @@ Example appsettings.json file is presented below:
     }
   ],
   "Page": {
-    "PageSize": "A4",
-    "PageOrientation": "Portrait",
-    "PageMarginPts": 20,
+    "Size": "A4",
+    "Orientation": "Portrait",
+    "MarginPts": 20,
     "CardsMarginPts": 1
   },
   "Text": {
